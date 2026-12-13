@@ -1,0 +1,65 @@
+head {
+    background-color: black;
+}
+
+body {
+  margin:0;
+  width: 100%;
+  height: 100%;
+}
+
+#background{
+  background-image: url("../images/download.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height:100vh;
+  width:100%;
+  display:grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+}
+
+html,
+body {
+    margin: 0;
+    background-color: rgb(69, 69, 69);
+}
+
+#aero-square {
+  width: 100%;
+  height: 100%;
+  background: rgba(194, 194, 194, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  color: white;
+
+  grid-column:3/8;
+  grid-row:3/12;
+
+
+}
+
+#person_icon img, #home img{
+  margin :0;
+  width: 100%;
+  height: 100%;
+  grid-column: 1/1;
+  grid-row: 1/1;
+}
+
+/* #contact img{
+  width: 50px;
+  height: 50px;
+} */
+
+#music img, #contact img, #idk img{
+  width: 50px;
+  height: 50px;
+}
+  
+            /* display: grid;
+            grid-template-columns:repeat(18,1fr);
+            grid-template-rows:repeat(11,1fr); */
